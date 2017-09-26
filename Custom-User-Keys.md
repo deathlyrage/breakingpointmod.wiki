@@ -22,3 +22,11 @@
 | 9 | **Autorun** | Automatic fast movement with mouse steering. Cancelled with any action. | 0 |
 | 10 |  **Zombie Movement** | _Currently disabled._ |  |
 | 11 |  **Earplugs** | Automatically lowers sound volume for use in vehicles and helicopters. Using the key again will revert to normal volume. | End |
+
+### Weapon shortcuts
+
+1. Primary weapon
+2. Secondary weapon
+3. Melee weapon
+4. Binoculars / Rangefinder
+5. Holster weapon
