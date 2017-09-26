@@ -1,0 +1,15 @@
+**Custom user keys** allow players additional hotkeys to bind for actions such as quick recovery or swapping of [weapons](#).
+
+[Breaking Point](#) has a number of unique actions which enable players to heal faster, jump over obstacles and perform other useful actions which are accessible with just one keypress.
+
+### Binding Keys
+1. While in main menu of Arma 3, select Configure (alternatively Control or Options) and then Controls
+2. Change the drop-down menu filter to Custom Controls. Here you can bind your custom user keys.
+
+### List of custom actions
+
+
+| ID | Name | Details | Example binding |
+| :---: | :---: | :---: | :---: |
+| 1 | Heal | Character sits down and starts healing after a short delay. Only health can be recovered, by default up to 75% of maximum health. | H |
+| 2 | Jump | Jump over walls and other obstacles. If binding this action to same key as Arma 3 defaul for Step Over (V key), Step Over needs to be bound to another key or disabled. | V |
