@@ -13,3 +13,7 @@
 | :---: | :---: | :---: | :---: |
 | 1 | Heal | Character sits down and starts healing after a short delay. Only health can be recovered, by default up to 75% of maximum health. | H |
 | 2 | Jump | Jump over walls and other obstacles. If binding this action to same key as Arma 3 defaul for Step Over (V key), Step Over needs to be bound to another key or disabled. | V |
+| 3 | Leave Group | Used to leave player [groups](#). |  |
+| 4 | Eat | Consumes random [food](#) if in inventory. | O |
+| 5 | Drink | Consumes random [drink](#) if in inventory. | P |
+| 6 | Drink | Uses a [Small Bandage](#) if in inventory.  | U |
