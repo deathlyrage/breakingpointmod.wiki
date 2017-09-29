@@ -7,3 +7,14 @@ _But they still fought._
 _Some against the island, many against each other and all against their fate._
 
 **Breaking Point** is a zombie survival total modification for [ARMA 3](http://arma3.com) with heavy focus on PvP (player versus player) elements. The mod has been in development since August 2013 and from September 2017 is developed by the community.
+
+![Breaking Point background](https://i.imgur.com/kvtnz3u.jpg)
+
+## Gameplay overview
+Breaking Point is based on ARMA 3 engine but has heavily customized features and mechanics of the base game, such as advanced [damage](#) calculation or wind having effect on [ballistics](#) , and has just as many completely new mechanics, items and gameplay features.
+
+Players take the role of a lone survivor washed up on an abandoned, formerly heavily militarized island with little to no [equipment](#). A mysterious infection originating from eastern Europe has wiped out the mainland population, and unbeknownst to the player character, the island formerly thought as a refuge has fallen decades ago, and is populated by near-mindless [infected](#) and other survivors, some hostile and others benevolent.
+
+The only given goal of the characters is to survive the desolate environment, the "zombies" and hostile encounters with other survivors. The only remote contact with other survivors is with the player's chosen [faction](#) text [chat](#) channel, if applicable – no other in-game communication channels exist besides direct communication and related channels.
+
+Additionally, players may use the [group system](#) to band together with nearby players, tame [dogs](#) to fight on their side, and found or join a [legion](#) with other players.
