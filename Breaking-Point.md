@@ -18,3 +18,20 @@ Players take the role of a lone survivor washed up on an abandoned, formerly hea
 The only given goal of the characters is to survive the desolate environment, the "zombies" and hostile encounters with other survivors. The only remote contact with other survivors is with the player's chosen [faction](#) text [chat](#) channel, if applicable – no other in-game communication channels exist besides direct communication and related channels.
 
 Additionally, players may use the [group system](#) to band together with nearby players, tame [dogs](#) to fight on their side, and found or join a [legion](#) with other players.
+
+### Factions
+Players in Breaking Point are given the choice of representing one of the [factions](#), some of which are opposed to each other directly, some of which are more neutral or hostile towards everyone. Players who wish to opt out of the faction system can choose to play as [independent](#) character.
+
+All other factions feature a progression system which when advanced grants the player special abilities like faster healing process, better starting equipment and other capabilities. Most factions also feature a [traitor](#) system which penalizes players for actions which are deemed as against the goals of the faction – players which attack their allies or perform poorly in the eyes of their faction may become traitors to their "cause".
+
+However, becoming a traitor is not a penalization of playing the game "wrong" – all players may choose how to approach any situation or faction as they see fit regardless of the faction system or its subset of rulings. There is no wrong way to approach the faction system, only different results.
+
+#### List of factions
+* [Engineer](#) - an upcoming faction with focus on [vehicles](#).
+* [Hunter](#) – a loose faction of killers who hunt all other players, including other hunters.
+* [Independent](#) – "pseudo-faction" with no progression or penalties.
+* [Nomad](#) – outdoorsmen with penchant for travel and survival.
+* [Outlaw](#) – bandits who steal and fight everyone but their own.
+* [Ranger](#) – the post-apocalyptic law enforcement who are allied with nomads and survivalists.
+* [Survivalist](#) – stealthy loners who prefer avoiding conflict at all costs.
+* [Undead](#) – an [infected](#) who has become stronger and faster than an average "zombie".
