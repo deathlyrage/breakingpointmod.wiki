@@ -35,3 +35,28 @@ However, becoming a traitor is not a penalization of playing the game "wrong" �
 * [Ranger](#) – the post-apocalyptic law enforcement who are allied with nomads and survivalists.
 * [Survivalist](#) – stealthy loners who prefer avoiding conflict at all costs.
 * [Undead](#) – an [infected](#) who has become stronger and faster than an average "zombie".
+
+![Factions](https://i.imgur.com/srbmy7v.jpg)
+
+### Equipment
+Players who wish to survive the post-apocalypse longer than few minutes need to arm themselves. Breaking Point features a massive variety of more than a hundred [weapons](#) and a great selection of attachments for almost all weapons, and include customization options ranging from different gun barrels to buttstocks and a large number of optics all based accurately on their real-world counterparts.
+
+Survivors can also outfit themselves with a variety of vests and backpacks. The [faction](#) system rewards higher level players with unique clothing and starting equipment, while the [independent](#) faction can find and equip unique clothing items found in the world.
+
+Breaking Point also features throwing and melee weapons, including but not limited to katanas, shovels, throwable infected needles, hammers and junk items, as well as common explosives and a multipurpose [I.E.D](#). specific to the [outlaw](#) faction. The mod also has a realistic [medical system](#) which includes treatment of life-threatening wounds, bleeding, infection and other ailments, as well as basic implementation of hunger and thrist needs and related supplies.
+
+![Box of matches](https://i.imgur.com/aQnRhtu.png)
+
+### Vehicles
+Simulation of [vehicles](#) is a large part of ARMA 3 gameplay, and vehicles are also present in Breaking Point. On the largest maps, over 60 vehicles of various types may be present in the world.
+
+Modern-day vehicles found in ARMA 3 base game have worn out since the fall of civilization, and the appearance of vehicles in Breaking Point. They are also in need of frequent repairs to keep running.
+
+Additionally, helicrashes and care package drops can be found on all maps and can provide players with high-tier equipment, weapons and supplies.
+
+![Rusty Vodnik](https://i.imgur.com/WVibpA6.png)
+
+### Construction
+Players are able to construct storage objects like crates and caches, as well as traps and even a safehouse called [haven](#). Havens effectively protect the specific containers and their contains within the haven, and can also contain various utility objects like a food grill or camera security system for added recovery and protection respectively. Havens are built inside existing buildings and locked with a keycode, and persist even without player interaction over longer periods of time.
+
+![Lock Keypad](https://i.imgur.com/sW0zK9F.jpg)
