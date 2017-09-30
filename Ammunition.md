@@ -8,11 +8,11 @@ enough ammunition that sudden gunfight can be over for you very quickly and then
 
 
 ## Contents
-* [Pistol Ammunition](#) - 9mm, .45acp, Magnum Rounds, 7,65 x 17 Browning
-* [Shotgun Ammunition](#) - 12 Gauge
-* [Hunting & Antique Ammunition](#) – Crossbow bolts, .22 Long Rifle, .223 Remington, 30.06 Springfield, .45-70 Government, .303 British, .300 Winchester, 7,92x57mm Mauser
-* [Military Grade Rifle Ammunition](#) – 5,45mm Russian, 5,56mm NATO, 6,5mm, .300 Blackout, 7,62mm Russian, 7,62 NATO
-* [High Powered Rifle Ammunition](#) – 7.62x54mm Russian, 9,3x65mm Russian, .338 Lapua Magnum, .408 Cheytac, .50BMG NATO, .50 Caliber Machine Gun Rounds
+* [Pistol Ammunition](https://github.com/deathlyrage/breakingpointmod/wiki/Ammunition#pistol-ammunition) - 9mm, .45acp, Magnum Rounds, 7,65 x 17 Browning
+* [Shotgun Ammunition](https://github.com/deathlyrage/breakingpointmod/wiki/Ammunition#shotgun-ammunition) - 12 Gauge
+* [Hunting & Antique Ammunition](https://github.com/deathlyrage/breakingpointmod/wiki/Ammunition#hunting--antique-ammunition) – Crossbow bolts, .22 Long Rifle, .223 Remington, 30.06 Springfield, .45-70 Government, .303 British, .300 Winchester, 7,92x57mm Mauser
+* [Military Grade Rifle Ammunition](https://github.com/deathlyrage/breakingpointmod/wiki/Ammunition#military-grade-rifle-ammunition) – 5,45mm Russian, 5,56mm NATO, 6,5mm, .300 Blackout, 7,62mm Russian, 7,62 NATO
+* [High Powered Rifle Ammunition](https://github.com/deathlyrage/breakingpointmod/wiki/Ammunition#high-powered-rifle-ammunition) – 7.62x54mm Russian, 9,3x65mm Russian, .338 Lapua Magnum, .408 Cheytac, .50BMG NATO, .50 Caliber Machine Gun Rounds
 
 
  ### Pistol Ammunition
