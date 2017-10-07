@@ -39,7 +39,7 @@ However, becoming a traitor is not a penalization of playing the game "wrong" â€
 ![Factions](https://i.imgur.com/srbmy7v.jpg)
 
 ### Equipment
-Players who wish to survive the post-apocalypse longer than few minutes need to arm themselves. Breaking Point features a massive variety of more than a hundred [weapons](#) and a great selection of attachments for almost all weapons, and include customization options ranging from different gun barrels to buttstocks and a large number of optics all based accurately on their real-world counterparts.
+Players who wish to survive the post-apocalypse longer than few minutes need to arm themselves. Breaking Point features a massive variety of more than a hundred [weapons](https://github.com/deathlyrage/breakingpointmod/wiki/Weapons) and a great selection of attachments for almost all weapons, and include customization options ranging from different gun barrels to buttstocks and a large number of optics all based accurately on their real-world counterparts.
 
 Survivors can also outfit themselves with a variety of vests and backpacks. The [faction](#) system rewards higher level players with unique clothing and starting equipment, while the [independent](#) faction can find and equip unique clothing items found in the world.
 
