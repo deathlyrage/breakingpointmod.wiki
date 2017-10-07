@@ -6,4 +6,4 @@
 
 The mod can be downloaded from [Steam Workshop](http://steamcommunity.com/sharedfiles/filedetails/?id=426629791).
 
-The gameplay of Breaking Point is realistic but also competitive in nature, including a wide range of [weapons](#) and [ammunition](https://github.com/deathlyrage/breakingpointmod/wiki/Ammunition) types, various [vehicles](#) and their [repair](#) system, player [bases](#), [helicrashes](#) and [care package](#) drops, and a character faction system with abilities and progression.
+The gameplay of Breaking Point is realistic but also competitive in nature, including a wide range of [weapons](https://github.com/deathlyrage/breakingpointmod/wiki/Weapons) and [ammunition](https://github.com/deathlyrage/breakingpointmod/wiki/Ammunition) types, various [vehicles](#) and their [repair](#) system, player [bases](#), [helicrashes](#) and [care package](#) drops, and a character faction system with abilities and progression.
