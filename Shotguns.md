@@ -7,9 +7,9 @@ Loud but effective at close quarters, the shotgun is the Classic weapon for surv
 ## List of Shotguns
 | Name | Rarity | Ammunition | Recoil | Weight | Attachments |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| [Lupara Double Barrel](#) ![](https://i.imgur.com/IxaaCAt.png)  | Abundant | [12 Gauge Slugs/Pellets](#) | High | Medium | No Attachment Support | 
-| [Old M4 Benelli Super 90](#) ![](https://i.imgur.com/e8hyMn5.png) | Common | [12 Gauge Slugs/Pellets](#) | High | Medium | [Close Quarters Optics](#) | 
-| [Old Remington 870 Express](#) ![](https://i.imgur.com/Lro5pqG.png) | Abundant | [12 Gauge Slugs/Pellets](#) | High | Medium | No Attachment Support | |  
+| [Lupara Double Barrel](#) ![](https://i.imgur.com/IxaaCAt.png)  | Abundant | [12 Gauge Slugs/Pellets](https://github.com/deathlyrage/breakingpointmod/wiki/Ammunition#shotgun-ammunition) | High | Medium | No Attachment Support | 
+| [Old M4 Benelli Super 90](#) ![](https://i.imgur.com/e8hyMn5.png) | Common | [12 Gauge Slugs/Pellets](https://github.com/deathlyrage/breakingpointmod/wiki/Ammunition#shotgun-ammunition) | High | Medium | [Close Quarters Optics](#) | 
+| [Old Remington 870 Express](#) ![](https://i.imgur.com/Lro5pqG.png) | Abundant | [12 Gauge Slugs/Pellets](https://github.com/deathlyrage/breakingpointmod/wiki/Ammunition#shotgun-ammunition) | High | Medium | No Attachment Support | |  
 
 
 #### Weapons
