@@ -19,6 +19,6 @@
 | ![](https://i.imgur.com/MtVyxk8.png) | [Battle Rifles](https://github.com/deathlyrage/breakingpointmod/wiki/Battle-Rifles) |
 | ![](https://i.imgur.com/VTMbw1a.png) | [Marksman Rifles](https://github.com/deathlyrage/breakingpointmod/wiki/Marksman-Rifles) |
 | ![](https://i.imgur.com/IWh5fOq.png) |  Light Machineguns |
-| ![](https://i.imgur.com/qhHBCY8.png) | [Melee Weapons](#) |
-| ![](https://i.imgur.com/SEqMaLl.png) | [Throwing Weapons](#) |
-| ![](https://i.imgur.com/Jkcged2.png) ![](https://i.imgur.com/mUXlwfq.png) ![](https://i.imgur.com/bA4lxpE.png)| [Explosives](#) |  |
+| ![](https://i.imgur.com/qhHBCY8.png) | [Melee Weapons](https://github.com/deathlyrage/breakingpointmod/wiki/Melee-Weapons) |
+| ![](https://i.imgur.com/SEqMaLl.png) | [Throwing Weapons](https://github.com/deathlyrage/breakingpointmod/wiki/Throwing-Weapons) |
+| ![](https://i.imgur.com/Jkcged2.png) ![](https://i.imgur.com/mUXlwfq.png) ![](https://i.imgur.com/bA4lxpE.png)| [Explosives](https://github.com/deathlyrage/breakingpointmod/wiki/Explosives) |  |
