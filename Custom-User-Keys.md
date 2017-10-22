@@ -1,6 +1,6 @@
-**Custom user keys** allow players additional hotkeys to bind for actions such as quick recovery or swapping of [weapons](#).
+**Custom user keys** allow players additional hotkeys to bind for actions such as quick recovery or swapping of [weapons](https://github.com/deathlyrage/breakingpointmod/wiki/Weapons).
 
-[Breaking Point](#) has a number of unique actions which enable players to heal faster, jump over obstacles and perform other useful actions which are accessible with just one keypress.
+[Breaking Point](https://github.com/deathlyrage/breakingpointmod/wiki/Breaking-Point) has a number of unique actions which enable players to heal faster, jump over obstacles and perform other useful actions which are accessible with just one keypress.
 
 ### Binding Keys
 1. While in main menu of Arma 3, select Configure (alternatively Control or Options) and then Controls
