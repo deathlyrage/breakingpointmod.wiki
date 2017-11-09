@@ -22,7 +22,7 @@
 | 9 | **Autorun** | Automatic fast movement with mouse steering. Cancelled with any action. | 0 |
 | 10 |  **Zombie Movement** | _Currently disabled._ |  |
 | 11 |  **Earplugs** | Automatically lowers sound volume for use in vehicles and helicopters. Using the key again will revert to normal volume. | End  |
-| 12 |  **Faction Stats** | In-game hint to see faction stats (WIP) |  |
+| 12 |  **Faction Stats** | In-game hint to see faction stats |  |
 
 ### Weapon shortcuts
 
