@@ -15,35 +15,35 @@ Breaking Point is based on ARMA 3 engine but has heavily customized features and
 
 Players take the role of a lone survivor washed up on an abandoned, formerly heavily militarized island with little to no [equipment](#). A mysterious infection originating from eastern Europe has wiped out the mainland population, and unbeknownst to the player character, the island formerly thought as a refuge has fallen decades ago, and is populated by near-mindless [infected](#) and other survivors, some hostile and others benevolent.
 
-The only given goal of the characters is to survive the desolate environment, the "zombies" and hostile encounters with other survivors. The only remote contact with other survivors is with the player's chosen [faction](#) text [chat](#) channel, if applicable – no other in-game communication channels exist besides direct communication and related channels.
+The only given goal of the characters is to survive the desolate environment, the "zombies" and hostile encounters with other survivors. The only remote contact with other survivors is with the player's chosen [faction](https://github.com/deathlyrage/breakingpointmod/wiki/Factions-&-Progression#factions) text [chat](#) channel, if applicable – no other in-game communication channels exist besides direct communication and related channels.
 
 Additionally, players may use the [group system](#) to band together with nearby players, tame [dogs](#) to fight on their side, and found or join a [legion](#) with other players.
 
 ### Factions
-Players in Breaking Point are given the choice of representing one of the [factions](#), some of which are opposed to each other directly, some of which are more neutral or hostile towards everyone. Players who wish to opt out of the faction system can choose to play as [independent](#) character.
+Players in Breaking Point are given the choice of representing one of the [factions](https://github.com/deathlyrage/breakingpointmod/wiki/Factions-&-Progression#factions), some of which are opposed to each other directly, some of which are more neutral or hostile towards everyone. Players who wish to opt out of the faction system can choose to play as [independent](https://github.com/deathlyrage/breakingpointmod/wiki/Factions-&-Progression#independent) character.
 
 All other factions feature a progression system which when advanced grants the player special abilities like faster healing process, better starting equipment and other capabilities. Most factions also feature a [traitor](#) system which penalizes players for actions which are deemed as against the goals of the faction – players which attack their allies or perform poorly in the eyes of their faction may become traitors to their "cause".
 
 However, becoming a traitor is not a penalization of playing the game "wrong" – all players may choose how to approach any situation or faction as they see fit regardless of the faction system or its subset of rulings. There is no wrong way to approach the faction system, only different results.
 
 #### List of factions
-* [Engineer](#) - an upcoming faction with focus on [vehicles](#).
-* [Hunter](#) – a loose faction of killers who hunt all other players, including other hunters.
-* [Independent](#) – "pseudo-faction" with no progression or penalties.
-* [Nomad](#) – outdoorsmen with penchant for travel and survival.
-* [Outlaw](#) – bandits who steal and fight everyone but their own.
-* [Ranger](#) – the post-apocalyptic law enforcement who are allied with nomads and survivalists.
-* [Survivalist](#) – stealthy loners who prefer avoiding conflict at all costs.
-* [Undead](#) – an [infected](#) who has become stronger and faster than an average "zombie".
+* [Engineer](https://github.com/deathlyrage/breakingpointmod/wiki/Factions-&-Progression#engineer) - an upcoming faction with focus on [vehicles](#).
+* [Hunter](https://github.com/deathlyrage/breakingpointmod/wiki/Factions-&-Progression#hunter) – a loose faction of killers who hunt all other players, including other hunters.
+* [Independent](https://github.com/deathlyrage/breakingpointmod/wiki/Factions-&-Progression#independent) – "pseudo-faction" with no progression or penalties.
+* [Nomad](https://github.com/deathlyrage/breakingpointmod/wiki/Factions-&-Progression#nomad) – outdoorsmen with penchant for travel and survival.
+* [Outlaw](https://github.com/deathlyrage/breakingpointmod/wiki/Factions-&-Progression#outlaw) – bandits who steal and fight everyone but their own.
+* [Ranger](https://github.com/deathlyrage/breakingpointmod/wiki/Factions-&-Progression#ranger) – the post-apocalyptic law enforcement who are allied with nomads and survivalists.
+* [Survivalist](https://github.com/deathlyrage/breakingpointmod/wiki/Factions-&-Progression#survivalist) – stealthy loners who prefer avoiding conflict at all costs.
+* [Undead](https://github.com/deathlyrage/breakingpointmod/wiki/Factions-&-Progression#undead) – an [infected](#) who has become stronger and faster than an average "zombie".
 
 ![Factions](https://i.imgur.com/srbmy7v.jpg)
 
 ### Equipment
 Players who wish to survive the post-apocalypse longer than few minutes need to arm themselves. Breaking Point features a massive variety of more than a hundred [weapons](https://github.com/deathlyrage/breakingpointmod/wiki/Weapons) and a great selection of attachments for almost all weapons, and include customization options ranging from different gun barrels to buttstocks and a large number of optics all based accurately on their real-world counterparts.
 
-Survivors can also outfit themselves with a variety of vests and backpacks. The [faction](#) system rewards higher level players with unique clothing and starting equipment, while the [independent](#) faction can find and equip unique clothing items found in the world.
+Survivors can also outfit themselves with a variety of vests and backpacks. The [faction](https://github.com/deathlyrage/breakingpointmod/wiki/Factions-&-Progression#factions) system rewards higher level players with unique clothing and starting equipment, while the [independent](https://github.com/deathlyrage/breakingpointmod/wiki/Factions-&-Progression#independent) faction can find and equip unique clothing items found in the world.
 
-Breaking Point also features throwing and melee weapons, including but not limited to katanas, shovels, throwable infected needles, hammers and junk items, as well as common explosives and a multipurpose [I.E.D](#). specific to the [outlaw](#) faction. The mod also has a realistic [medical system](#) which includes treatment of life-threatening wounds, bleeding, infection and other ailments, as well as basic implementation of hunger and thrist needs and related supplies.
+Breaking Point also features throwing and melee weapons, including but not limited to katanas, shovels, throwable infected needles, hammers and junk items, as well as common explosives and a multipurpose [I.E.D](#). specific to the [outlaw](https://github.com/deathlyrage/breakingpointmod/wiki/Factions-&-Progression#outlaw) faction. The mod also has a realistic [medical system](#) which includes treatment of life-threatening wounds, bleeding, infection and other ailments, as well as basic implementation of hunger and thrist needs and related supplies.
 
 ![Box of matches](https://i.imgur.com/aQnRhtu.png)
 
