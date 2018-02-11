@@ -72,3 +72,9 @@ Allows you to view the external area of your haven.
 | Stove      	| 1 x Stove  2 x Steel  1 x Fiberglass Panel  1 x Electrical Wire  1 x Battery 	| Hammer Haven Stove Blueprint          	|
 | Television 	| 1 x Nails 5 x Electrical Wire 3 x Electronics Board 2 x Steel 1 x Battery    	| Hammer Haven Old Television Blueprint 	|
 | I.E.D.     	| 4 x Hand Grenade 2 x Nails 1 x Engine Coolant 1 x Electrical Wire            	| Radio Haven I.E.D Blueprint           	|
+
+### Notes
+* Upon Locking your Haven, all of your built items (and the objects contained within) inside the haven will now despawn until the haven is unlocked again. This reduces the load on the server.
+* There is no limit to the amount of items that can be created inside a Haven other than the individual Player Storage Item Limit.
+* Crates, Caches & Safes cannot be built inside a Haven.
+* It's sometimes possible to build non-haven objects inside a haven however none of them are locked and can be easily destroyed by a collision exploiting player.
