@@ -31,9 +31,21 @@ There is a range of buildings available to select from to create your Haven, cho
 | :---: | :---: | :---: | :---: | :---: |
 | ![](https://community.bistudio.com/wikidata/images/thumb/4/47/Land_i_House_Small_01_V1_F.jpg/150px-Land_i_House_Small_01_V1_F.jpg) | ![](https://community.bistudio.com/wikidata/images/thumb/e/e6/Land_i_House_Small_01_V2_F.jpg/150px-Land_i_House_Small_01_V2_F.jpg)|![](https://community.bistudio.com/wikidata/images/thumb/e/ea/Land_i_House_Small_01_V3_F.jpg/150px-Land_i_House_Small_01_V3_F.jpg) |![](https://community.bistudio.com/wikidata/images/thumb/e/ee/Land_i_House_Small_02_V2_F.jpg/150px-Land_i_House_Small_02_V2_F.jpg)|![](https://community.bistudio.com/wikidata/images/thumb/9/99/Land_i_House_Small_02_V1_F.jpg/150px-Land_i_House_Small_02_V1_F.jpg)|
 
-| Single Story 6 | Single Story 7 | Single Story 8 | Single Story 9 |
-| :---: | :---: | :---: | :---: |
-|![](https://community.bistudio.com/wikidata/images/thumb/d/de/Land_i_House_Small_02_V3_F.jpg/150px-Land_i_House_Small_02_V3_F.jpg) |![](https://community.bistudio.com/wikidata/images/thumb/c/cf/Land_i_House_Small_03_V1_F.jpg/150px-Land_i_House_Small_03_V1_F.jpg) |![](https://community.bistudio.com/wikidata/images/thumb/0/07/Land_i_Stone_HouseSmall_V1_F.jpg/150px-Land_i_Stone_HouseSmall_V1_F.jpg) |![](https://community.bistudio.com/wikidata/images/thumb/5/5e/Land_i_Stone_Shed_V1_F.jpg/150px-Land_i_Stone_Shed_V1_F.jpg) |
+| Single Story 6 | Single Story 7 | Single Story 8 | Single Story 9 | Single Story 10
+| :---: | :---: | :---: | :---: | :---: |
+|![](https://community.bistudio.com/wikidata/images/thumb/d/de/Land_i_House_Small_02_V3_F.jpg/150px-Land_i_House_Small_02_V3_F.jpg) | ![](https://community.bistudio.com/wikidata/images/thumb/c/cf/Land_i_House_Small_03_V1_F.jpg/150px-Land_i_House_Small_03_V1_F.jpg) | ![](https://community.bistudio.com/wikidata/images/thumb/0/07/Land_i_Stone_HouseSmall_V1_F.jpg/150px-Land_i_Stone_HouseSmall_V1_F.jpg) | ![](https://community.bistudio.com/wikidata/images/thumb/d/dd/Land_i_Stone_HouseSmall_V2_F.jpg/150px-Land_i_Stone_HouseSmall_V2_F.jpg) | ![](https://community.bistudio.com/wikidata/images/thumb/5/5b/Land_i_Stone_HouseSmall_V3_F.jpg/150px-Land_i_Stone_HouseSmall_V3_F.jpg) |
+
+| Single Story 11 | Single Story 12 | Single Story 13 
+| :---: | :---: | :---: | 
+| ![](https://community.bistudio.com/wikidata/images/thumb/2/25/Land_i_Stone_Shed_V2_F.jpg/150px-Land_i_Stone_Shed_V2_F.jpg) | ![](https://community.bistudio.com/wikidata/images/thumb/2/25/Land_i_Stone_Shed_V2_F.jpg/150px-Land_i_Stone_Shed_V2_F.jpg) | ![](https://community.bistudio.com/wikidata/images/thumb/1/16/Land_i_Stone_Shed_V3_F.jpg/150px-Land_i_Stone_Shed_V3_F.jpg) |
+
+| Double Story 1 | Double Story 2 | Double Story 3  
+| :---: | :---: | :---: |
+|![](https://community.bistudio.com/wikidata/images/thumb/8/83/Land_i_House_Big_01_V1_F.jpg/150px-Land_i_House_Big_01_V1_F.jpg) |![](https://community.bistudio.com/wikidata/images/thumb/1/1e/Land_i_House_Big_01_V2_F.jpg/150px-Land_i_House_Big_01_V2_F.jpg) |![](https://community.bistudio.com/wikidata/images/thumb/d/de/Land_i_House_Big_01_V3_F.jpg/150px-Land_i_House_Big_01_V3_F.jpg) |
+
+| Double Story 4 | Double Story 5 | Double Story 6 
+| :---: | :---: | :---: |
+|![](https://community.bistudio.com/wikidata/images/thumb/0/0e/Land_i_House_Big_02_V1_F.jpg/150px-Land_i_House_Big_02_V1_F.jpg) |![](https://community.bistudio.com/wikidata/images/thumb/a/af/Land_i_House_Big_02_V2_F.jpg/150px-Land_i_House_Big_02_V2_F.jpg) |![](https://community.bistudio.com/wikidata/images/thumb/a/a2/Land_i_House_Big_02_V3_F.jpg/150px-Land_i_House_Big_02_V3_F.jpg) |
 
 ## Haven Constructables
 Havens have their own specific items that can only be built in a building that has been turned into a haven.
