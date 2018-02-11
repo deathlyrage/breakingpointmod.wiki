@@ -39,7 +39,7 @@ There is a range of buildings available to select from to create your Haven, cho
 | :---: | :---: | :---: | 
 | ![](https://community.bistudio.com/wikidata/images/thumb/2/25/Land_i_Stone_Shed_V2_F.jpg/150px-Land_i_Stone_Shed_V2_F.jpg) | ![](https://community.bistudio.com/wikidata/images/thumb/2/25/Land_i_Stone_Shed_V2_F.jpg/150px-Land_i_Stone_Shed_V2_F.jpg) | ![](https://community.bistudio.com/wikidata/images/thumb/1/16/Land_i_Stone_Shed_V3_F.jpg/150px-Land_i_Stone_Shed_V3_F.jpg) |
 
-| Double Story 1 | Double Story 2 | Double Story 3  
+|[Double Story 1 | Double Story 2 | Double Story 3  
 | :---: | :---: | :---: |
 |![](https://community.bistudio.com/wikidata/images/thumb/8/83/Land_i_House_Big_01_V1_F.jpg/150px-Land_i_House_Big_01_V1_F.jpg) |![](https://community.bistudio.com/wikidata/images/thumb/1/1e/Land_i_House_Big_01_V2_F.jpg/150px-Land_i_House_Big_01_V2_F.jpg) |![](https://community.bistudio.com/wikidata/images/thumb/d/de/Land_i_House_Big_01_V3_F.jpg/150px-Land_i_House_Big_01_V3_F.jpg) |
 
