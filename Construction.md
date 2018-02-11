@@ -44,6 +44,9 @@ The Military Crate is one of the easiest storage items to create due to low numb
 Each Faction has their own specific "Cache" skin to allow for easy identification. Caches hold more than crates.
 Military Caches can be harder to build due to the number and weight of the required building materials.
 
+### Important Note
+### All empty storage containers will be Deleted after the next restart.
+
 | Name             	| Capacity  	| Materials                                                 	| Tools                              	|
 |------------------	|-----------	|-----------------------------------------------------------	|------------------------------------	|
 | Military Netting 	| None      	| 4x Netting Material 4x Pair of Aluminum Poles             	| Hammer Military Netting blueprint  	|
