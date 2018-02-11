@@ -50,21 +50,22 @@ There is a range of buildings available to select from to create your Haven, cho
 ## Haven Constructables
 Havens have their own specific items that can only be built in a building that has been turned into a haven.
 
-### Internal Items
-
+### Internal item storage objects
 
 | Name         	| Capacity 	| Materials                                                            	| Tools                                      	|
 |--------------	|----------	|----------------------------------------------------------------------	|--------------------------------------------	|
 | Fuel Barrel  	| TBC      	| 1 x Nails 1 x Fiberglass Panel 2 x Fuel Hose Kit 2 x WaterProof Tape 	| Hammer Haven Fuel Barrel Blueprint         	|
 | Water Barrel 	| TBC      	| 1 x Nails 1 x Fiberglass Panel 2 x Fuel Hose Kit 2 x Waterproof Tape 	| Hammer Haven Water Barrel Blueprint        	|
+| Stove      	| N/A | 1 x Stove  2 x Steel  1 x Fiberglass Panel  1 x Electrical Wire  1 x Battery 	| Hammer Haven Stove Blueprint          	|
 | Chest        	| Low      	| 3 x Box Of Nails 3x Small Wooden Pallet 1x Steel                     	| Hammer Toolbox Haven Chest blueprint       	|
 | Icebox       	| Medium   	| 2 x Fiberglass Panels 2 x Steel 1 x Battery                          	| Hammer Toolbox Haven Icebox blueprint      	|
 | Gun Cabinet  	| High     	| 4x Box Of Nails 3x Steel 3x Fiberglass                               	| Hammer Haven Toolbox Gun Cabinet blueprint 	|
 
+
 ### Reinforcments
 Haven Reinforcments do not work in the current state of Breaking Point.
 
-### Defenses
+### Defense
 * Ability to attach the I.E.D. to your haven lock.
 The I.E.D. will auto explode after 3 failed unlock attempts in a row (TBC)
 * Haven Camera Security System / Television Buildable.
@@ -72,7 +73,6 @@ Allows you to view the external area of your haven.
 
 | Name       	| Materials                                                                    	| Tools                                 	|
 |------------	|------------------------------------------------------------------------------	|---------------------------------------	|
-| Stove      	| 1 x Stove  2 x Steel  1 x Fiberglass Panel  1 x Electrical Wire  1 x Battery 	| Hammer Haven Stove Blueprint          	|
 | Television 	| 1 x Nails 5 x Electrical Wire 3 x Electronics Board 2 x Steel 1 x Battery    	| Hammer Haven Old Television Blueprint 	|
 | I.E.D.     	| 4 x Hand Grenade 2 x Nails 1 x Engine Coolant 1 x Electrical Wire            	| Radio Haven I.E.D Blueprint           	|
 
