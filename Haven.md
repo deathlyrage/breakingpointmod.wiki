@@ -34,3 +34,29 @@ There is a range of buildings available to select from to create your Haven, cho
 | Single Story 6 | Single Story 7 | Single Story 8 | Single Story 9 |
 | :---: | :---: | :---: | :---: |
 |![](https://community.bistudio.com/wikidata/images/thumb/d/de/Land_i_House_Small_02_V3_F.jpg/150px-Land_i_House_Small_02_V3_F.jpg) |![](https://community.bistudio.com/wikidata/images/thumb/c/cf/Land_i_House_Small_03_V1_F.jpg/150px-Land_i_House_Small_03_V1_F.jpg) |![](https://community.bistudio.com/wikidata/images/thumb/0/07/Land_i_Stone_HouseSmall_V1_F.jpg/150px-Land_i_Stone_HouseSmall_V1_F.jpg) |![](https://community.bistudio.com/wikidata/images/thumb/5/5e/Land_i_Stone_Shed_V1_F.jpg/150px-Land_i_Stone_Shed_V1_F.jpg) |
+
+## Haven Constructables
+Havens have their own specific items that can only be built in a building that has been turned into a haven.
+
+### Internal Items
+* Chest
+* Icebox
+* Gun Cabinet
+* Fuel Barrel
+* Water Barrel
+* Stove
+
+### Reinforcments
+Haven Reinforcments do not work in the current state of Breaking Point.
+
+### Defenses
+* Ability to attach the I.E.D. to your haven lock.
+The I.E.D. will auto explode after 3 failed unlock attempts in a row (TBC)
+* Haven Camera Security System / Television Buildable.
+Allows you to view the external area of your haven.
+
+| Name       	| Materials                                                                    	| Tools                                 	|
+|------------	|------------------------------------------------------------------------------	|---------------------------------------	|
+| Stove      	| 1 x Stove  2 x Steel  1 x Fiberglass Panel  1 x Electrical Wire  1 x Battery 	| Hammer Haven Stove Blueprint          	|
+| Television 	| 1 x Nails 5 x Electrical Wire 3 x Electronics Board 2 x Steel 1 x Battery    	| Hammer Haven Old Television Blueprint 	|
+| I.E.D.     	| 4 x Hand Grenade 2 x Nails 1 x Engine Coolant 1 x Electrical Wire            	| Radio Haven I.E.D Blueprint           	|
