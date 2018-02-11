@@ -51,12 +51,15 @@ There is a range of buildings available to select from to create your Haven, cho
 Havens have their own specific items that can only be built in a building that has been turned into a haven.
 
 ### Internal Items
-* Chest
-* Icebox
-* Gun Cabinet
-* Fuel Barrel
-* Water Barrel
-* Stove
+
+
+| Name         	| Capacity 	| Materials                                                            	| Tools                                      	|
+|--------------	|----------	|----------------------------------------------------------------------	|--------------------------------------------	|
+| Fuel Barrel  	| TBC      	| 1 x Nails 1 x Fiberglass Panel 2 x Fuel Hose Kit 2 x WaterProof Tape 	| Hammer Haven Fuel Barrel Blueprint         	|
+| Water Barrel 	| TBC      	| 1 x Nails 1 x Fiberglass Panel 2 x Fuel Hose Kit 2 x Waterproof Tape 	| Hammer Haven Water Barrel Blueprint        	|
+| Chest        	| Low      	| 3 x Box Of Nails 3x Small Wooden Pallet 1x Steel                     	| Hammer Toolbox Haven Chest blueprint       	|
+| Icebox       	| Medium   	| 2 x Fiberglass Panels 2 x Steel 1 x Battery                          	| Hammer Toolbox Haven Icebox blueprint      	|
+| Gun Cabinet  	| High     	| 4x Box Of Nails 3x Steel 3x Fiberglass                               	| Hammer Haven Toolbox Gun Cabinet blueprint 	|
 
 ### Reinforcments
 Haven Reinforcments do not work in the current state of Breaking Point.
@@ -78,11 +81,3 @@ Allows you to view the external area of your haven.
 * There is no limit to the amount of items that can be created inside a Haven other than the individual Player Storage Item Limit.
 * Crates, Caches & Safes cannot be built inside a Haven.
 * It's sometimes possible to build non-haven objects inside a haven however none of them are locked and can be easily destroyed by a collision exploiting player.
-
-| Name         	| Capacity 	| Materials                                                            	| Tools                                      	|
-|--------------	|----------	|----------------------------------------------------------------------	|--------------------------------------------	|
-| Fuel Barrel  	| TBC      	| 1 x Nails 1 x Fiberglass Panel 2 x Fuel Hose Kit 2 x WaterProof Tape 	| Hammer Haven Fuel Barrel Blueprint         	|
-| Water Barrel 	| TBC      	| 1 x Nails 1 x Fiberglass Panel 2 x Fuel Hose Kit 2 x Waterproof Tape 	| Hammer Haven Water Barrel Blueprint        	|
-| Chest        	| Low      	| 3 x Box Of Nails 3x Small Wooden Pallet 1x Steel                     	| Hammer Toolbox Haven Chest blueprint       	|
-| Icebox       	| Medium   	| 2 x Fiberglass Panels 2 x Steel 1 x Battery                          	| Hammer Toolbox Haven Icebox blueprint      	|
-| Gun Cabinet  	| High     	| 4x Box Of Nails 3x Steel 3x Fiberglass                               	| Hammer Haven Toolbox Gun Cabinet blueprint 	|
