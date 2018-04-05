@@ -27,6 +27,9 @@ To create a Locking Kit you will need the following items;
 ### Compatible Buildings
 There is a range of buildings available to select from to create your Haven, choose wisely as once you have placed your lock, you cannot recover the materials, so if you choose badly you will need to find the Locking Kit Materials all over again.
 
+##ATTENTION
+There are more color variants of those buildings listed below that are also compatible buildings for havens and some similar that have one additional door.
+
 | Single Story 1| Single Story 2 | Single Story 3 | Single Story 4 | Single Story 5
 | :---: | :---: | :---: | :---: | :---: |
 | ![](https://community.bistudio.com/wikidata/images/thumb/4/47/Land_i_House_Small_01_V1_F.jpg/150px-Land_i_House_Small_01_V1_F.jpg) | ![](https://community.bistudio.com/wikidata/images/thumb/e/e6/Land_i_House_Small_01_V2_F.jpg/150px-Land_i_House_Small_01_V2_F.jpg)|![](https://community.bistudio.com/wikidata/images/thumb/e/ea/Land_i_House_Small_01_V3_F.jpg/150px-Land_i_House_Small_01_V3_F.jpg) |![](https://community.bistudio.com/wikidata/images/thumb/e/ee/Land_i_House_Small_02_V2_F.jpg/150px-Land_i_House_Small_02_V2_F.jpg)|![](https://community.bistudio.com/wikidata/images/thumb/9/99/Land_i_House_Small_02_V1_F.jpg/150px-Land_i_House_Small_02_V1_F.jpg)|
