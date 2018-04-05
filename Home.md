@@ -2,7 +2,7 @@
 
 ![LOGO](https://i.imgur.com/UGDGL00.jpg)
 
-[Breaking Point](#) is a PvP zombie survival total modification for the [ARMA 3](http://arma3.com) engine. The mod has been in development since August 2013 and is currently an Open Source Project, playable through comunity servers.
+Breaking Point is a PvP zombie survival total modification for the [ARMA 3](http://arma3.com) engine. The mod has been in development since August 2013 and is currently an Open Source Project, playable through comunity servers.
 
 The mod can be downloaded from [Steam Workshop](http://steamcommunity.com/sharedfiles/filedetails/?id=426629791).
 
