@@ -6,6 +6,7 @@ Player behavior guidelines in relation to factions in a nutshell:
 * Players are free to play with whomever they choose which can lead to [mixed group](#) play. Approach strangers extremely carefully regardless of their faction.
 * Sharing the same faction as another player does NOT guarantee that he or she will be friendly or not outright hostile towards you.
 * Certain faction features and benefits have not yet been implemented.
+* If your are not playing by the rules of your faction you will become a [traitor](https://github.com/deathlyrage/breakingpointmod/wiki/Traitor).
 
 ## Ranger
 ![LOGO](https://i.imgur.com/LF9bEUW.jpg)
