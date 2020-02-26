@@ -34,7 +34,7 @@ However, becoming a traitor is not a penalization of playing the game "wrong" �
 * [Outlaw](https://github.com/deathlyrage/breakingpointmod/wiki/Factions-&-Progression#outlaw) – bandits who steal and fight everyone but their own.
 * [Ranger](https://github.com/deathlyrage/breakingpointmod/wiki/Factions-&-Progression#ranger) – the post-apocalyptic law enforcement who are allied with nomads and survivalists.
 * [Survivalist](https://github.com/deathlyrage/breakingpointmod/wiki/Factions-&-Progression#survivalist) – stealthy loners who prefer avoiding conflict at all costs.
-* [Undead](https://github.com/deathlyrage/breakingpointmod/wiki/Factions-&-Progression#undead) – an [infected](#) who has become stronger and faster than an average "zombie".
+* [Undead Watchers](https://github.com/deathlyrage/breakingpointmod/wiki/Factions-&-Progression#undead) – a group of survivors who wear zombie skins on their face and zombie guts on their clothes to walk freely among the dead.
 
 ![Factions](https://i.imgur.com/srbmy7v.jpg)
 
