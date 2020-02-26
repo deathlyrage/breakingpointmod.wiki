@@ -184,26 +184,35 @@ Survivalists are the unseen pacifists of Breaking Point, interacting with others
 ## Engineer
 ![LOGO](https://i.imgur.com/gzXOUIg.jpg)
 
-The existence of this faction is disputed – it's based on wild rumors and ramblings of deranged survivors who claim to have seen a Starter Motor repaired with Duct Tape and a Tin Can, or an aircraft falling out of sky after a single shot...
-The only evidence of the so-called "engineers" can be attributed to the Engineer Utility Pack which may have been pieced together by said raving survivors.
+The only truly neutral faction in the entire game, the Engineers aim to help others and cooperate. They excel at vehicle repairs and medical aid.
 
+**Benefits**:
+- Starting toolbox at all three levels
+- Starting medical supplies, increased medical supplies at level 2 and 3
+- Gut animals for +10 points
+- Starting blueprint at level 3
 
+**Disadvantages**:
+- Will not gain points for killing other factions (unless they are traitor)
+- Lose massive points for destroying crates or vehicles or killing other Engineers
 
 ## Undead
 ![LOGO](https://i.imgur.com/alYxdNx.jpg)
 
-A particularly ferocious survivor that has been infected with the outbreak, now preying on their former brethren. Undead players are not easily distinguished from common zombies, but possess enhanced predatory abilities.
+This is an antagonist human faction that covers themselves with zombie blood and wears zombie masks over their faces. They are stealth to zombies and despise humanity. Their main aim is chaos.
 
 **Benefits**:
-- Spawning as undead replaces existing zombie on the server, providing instanteous jump to action
-- Enhanced endurance and senses; see in darkness, hear the heartbeats of the living, control hordes of zombies...
-- Difficult to tell apart from common zombies, which can provide unprecedented element of surprise
+- Stealth to all zombies on the map
+- Can shoot guns or make noise to draw zombies to locations, forming small hordes
+- Can kill any player in the game for points. Will score 0 for killing other Undead Watchers
 
 **Disadvantages**:
-- Cannot access inventory, vehicles, groups or chat
-- Requires max level outlaw and hunter to play, and is limited to 20% of server population
+- Cannot be in a group or legion
+- Does not start with a map at level 1
+- Cannot repair vehicles
+- The only faction in the game that does not get starting diary with how many factions are playing and general current location info
 
-The Undead gain points for killing anyone and feasting on corpses of players. They lose points on dying. 
+The Undead Watchers gain points for killing anyone but themselves.
 
 ## Independent
 ![LOGO](https://i.imgur.com/rkEHa5j.jpg)
