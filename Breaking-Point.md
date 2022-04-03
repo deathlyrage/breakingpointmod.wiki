@@ -27,7 +27,7 @@ All other factions feature a progression system which when advanced grants the p
 However, becoming a traitor is not a penalization of playing the game "wrong" – all players may choose how to approach any situation or faction as they see fit regardless of the faction system or its subset of rulings. There is no wrong way to approach the faction system, only different results.
 
 #### List of factions
-* [Engineer](https://github.com/deathlyrage/breakingpointmod/wiki/Factions-&-Progression#engineer) - an upcoming faction with focus on [vehicles](#).
+* [Engineer](https://github.com/deathlyrage/breakingpointmod/wiki/Factions-&-Progression#engineer) - a support faction with focus on [vehicles](#).
 * [Hunter](https://github.com/deathlyrage/breakingpointmod/wiki/Factions-&-Progression#hunter) – a loose faction of killers who hunt all other players, including other hunters.
 * [Independent](https://github.com/deathlyrage/breakingpointmod/wiki/Factions-&-Progression#independent) – "pseudo-faction" with no progression or penalties.
 * [Nomad](https://github.com/deathlyrage/breakingpointmod/wiki/Factions-&-Progression#nomad) – outdoorsmen with penchant for travel and survival.
