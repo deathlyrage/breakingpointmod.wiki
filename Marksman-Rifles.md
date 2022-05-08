@@ -24,7 +24,7 @@
 | [SVD Dragunov](#) ![](https://i.imgur.com/po1x7VK.png)  | Very Rare | [7,62x54mm Russian](https://github.com/deathlyrage/breakingpointmod/wiki/Ammunition#762x54mm-russian) | Medium High | ![](https://i.imgur.com/l0R7Cg6.jpg) | [Sniper Optics](#) PSO Scopes Only | 
 | [SVDK](#) ![](https://i.imgur.com/zyUXjjz.png)  | Very Rare | [9,3x64mm Brenneke](https://github.com/deathlyrage/breakingpointmod/wiki/Ammunition#93x64mm-russian) | Medium High | ![](https://i.imgur.com/IA9GtCk.jpg) | [Sniper Optics](#) PSO Scopes Only | 
 | [TranQ Rifle](#) ![](https://i.imgur.com/A89cgoq.png)  | Faction Specific | [7,62x51mm NATO Various](https://github.com/deathlyrage/breakingpointmod/wiki/Ammunition#762x51mm-nato) | Medium High | ![](https://i.imgur.com/p0Fuewr.jpg) | [Close Quarters Optics](#), [Rifle Optics](#), [Sniper Optics](#) WIP to be Confirmed |  |
-[VSS Vintorez](#) ![](https://imgur.com/xMpTfu0)  | Faction Specific | [9x39 Subsonic](https://github.com/deathlyrage/breakingpointmod/wiki/Ammunition#762x51mm-nato) | Medium | ![](https://imgur.com/07Z10rZ) | [Close Quarters Optics](#), [Rifle Optics](#), [Sniper Optics](#) Built In Suppressor |  |
+[VSS Vintorez](#) ![](https://imgur.com/xMpTfu0.png)  | Faction Specific | [9x39 Subsonic](https://github.com/deathlyrage/breakingpointmod/wiki/Ammunition#762x51mm-nato) | Medium | ![](https://imgur.com/07Z10rZ.png) | [Close Quarters Optics](#), [Rifle Optics](#), [Sniper Optics](#) Built In Suppressor |  |
 
 #### Weapons
 | Type | Name |
