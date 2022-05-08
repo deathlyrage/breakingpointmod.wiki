@@ -209,7 +209,16 @@ Russian standard issue cartridge for the smaller caliber AK rifles. The 5.45x39m
 | ![](https://i.imgur.com/6SLs003.png) 5,45x39mm Russian HP | 30 Rounds | TBC | TBC | TBC | TBC | TBC| TBC | [AKS-74U](#), [AK-74M](#), [AK-74M GL](#), [AK-105](#), [AK-107](#), [AK-107 GL](#), [RPK-107](#) |  
 | ![](https://i.imgur.com/6SLs003.png) 5,45x39mm Russian 7T22 | 30 Rounds | TBC | TBC | TBC | TBC | TBC | TBC | [AKS-74U](#), [AK-74M](#), [AK-74M GL](#), [AK-105](#), [AK-107](#), [AK-107 GL](#), [RPK-107](#) |  |
 
+#### 9x39mm Subsonic
 
+Standard subsonic rounds for the VSS Vintorez. The 9x39 is based on the Soviet 7.62×39mm round, but with the neck expanded to fit a 9.3 mm bullet
+
+*  5.45x39mm Russian - Standard full metal jacket ball round capable of medium damage and medium/high wounding and hydrostatic shock effects. 
+
+| Name | Magazine Size(s) | Center Mass Damage | Extremity Damage | Critical Hit Damage | Damage | Noise | Effective Range | Used in | 
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| ![](https://imgur.com/C6k7SUA.png) 9x39mm Subsonic |10 Rounds | 10% | 10-15% | 20-24% | Medium | Low | 200m | [VSS VINTOREZ](#) |
+|
 
 
 
