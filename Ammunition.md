@@ -218,7 +218,6 @@ Standard subsonic rounds for the VSS Vintorez. The 9x39 is based on the Soviet 7
 | Name | Magazine Size(s) | Center Mass Damage | Extremity Damage | Critical Hit Damage | Damage | Noise | Effective Range | Used in | 
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | ![](https://imgur.com/C6k7SUA.png) 9x39mm Subsonic |10 Rounds | 10% | 10-15% | 20-24% | Medium | Low | 200m | [VSS VINTOREZ](#) |
-|
 
 
 
